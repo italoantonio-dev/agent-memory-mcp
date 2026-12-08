@@ -1,0 +1,15 @@
+.venv/
+.deps/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+secrets/*
+!secrets/.gitkeep
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+

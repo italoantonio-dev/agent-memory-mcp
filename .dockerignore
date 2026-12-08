@@ -1,0 +1,7 @@
+.git
+.venv
+.deps
+secrets
+__pycache__
+*.py[cod]
+tests
